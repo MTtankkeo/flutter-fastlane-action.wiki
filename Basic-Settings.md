@@ -106,6 +106,15 @@ Another method is to encode the contents of the JSON file in Base64 and add it a
      service-account-json: ${{ secrets.SERVICE_ACCOUNT_JSON_BASE64 }}
 ```
 
+#### Google Play Android Developer API
+Now go to [Google Play Android Developer API](https://console.cloud.google.com/marketplace/product/google/androidpublisher.googleapis.com) and enable the Google Play Android Developer API so that Fastlane can remotely upload your project to the Play Store.
+
+#### Play Store Console - Invite User
+And... Now you need to invite the Google service account (IAM account) to the Google Play Console using the app owner account. For permissions, select all items under the `Releases` category.
+
+<img width="800" alt="invite_user-1" src="https://github.com/user-attachments/assets/a32f9d95-2c40-4e93-9fae-8f1821f6aa10" />
+<img width="800" alt="invite_user-2" src="https://github.com/user-attachments/assets/0a004a87-46d0-4b80-8e27-534d82f8596a" />
+
 ### 6. Creating and Registering an API Key on the App Store
 Move to [App Store Connect API](https://appstoreconnect.apple.com/access/integrations/api). The logged-in account must be the app owner or an account with equivalent permissions.
 
