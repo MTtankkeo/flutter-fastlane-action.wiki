@@ -89,7 +89,7 @@ After navigating to the page, click the `Create Service Account` button. You can
 Click on the newly created IAM account and go to the `Keys` section. Then, follow the image below to create a JSON key file and download it to your local machine.
 
 <img width="800" alt="step 4-1" src="https://github.com/user-attachments/assets/fb6a8bcc-60d4-4148-b437-d107dce0491a" />
-<img width="800" alt="step 4-2" src="https://github.com/user-attachments/assets/52e6e96b-7d2e-45f6-a0f8-092924455d3c" />
+<img width="800" alt="step 4-2" src="https://github.com/user-attachments/assets/57e8a5bd-5588-4403-b2ce-a776da1f660f" />
 <img width="800" alt="step 4-3" src="https://github.com/user-attachments/assets/a106ef15-cbcf-4286-8165-6fdeb493d2ff" />
 <br/><br/>
 
