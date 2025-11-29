@@ -142,7 +142,7 @@ After going to [Apple Developer](https://developer.apple.com/account), scroll do
 <img width="800" alt="example" src="https://github.com/user-attachments/assets/1e9eb662-0e66-4d47-a264-348a83ae2031" />
 
 ### 8. Writing a Simple GitHub Actions YML
-Move to [templates/deploy.yml](https://github.com/MTtankkeo/flutter-fastlane-action/blob/main/templates/deploy.yml) to download a basic GitHub Actions template YML, add it to the `.github/workflows/` folder in your Flutter project, and then commit and push the changes.
+Move to [templates/basic_deploy.yml](https://github.com/MTtankkeo/flutter-fastlane-action/blob/main/templates/basic_deploy.yml) or [templates/advanced_depoy.yml](https://github.com/MTtankkeo/flutter-fastlane-action/blob/main/templates/advanced_depoy.yml) to download a basic GitHub Actions template YML, add it to the `.github/workflows/` folder in your Flutter project, and then commit and push the changes.
 
 > See Also, In the template, either remove the comments or add additional settings to ensure that the Flutter app can build successfully.
 
