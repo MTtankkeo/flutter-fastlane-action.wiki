@@ -93,7 +93,7 @@ Click on the newly created IAM account and go to the `Keys` section. Then, follo
 <img width="800" alt="step 4-3" src="https://github.com/user-attachments/assets/a106ef15-cbcf-4286-8165-6fdeb493d2ff" />
 <br/><br/>
 
-Now, add the downloaded JSON file to the android/app/ folder of your Flutter project and name it google-services.json. If your project is in a public repository, ensure that this file is added separately during the deployment process.
+Now, add the downloaded JSON file to the android/app/ folder of your Flutter project and name it `service-account.json`. If your project is in a public repository, ensure that this file is added separately during the deployment process.
 
 #### Using GitHub Secrets
 Another method is to encode the contents of the JSON file in Base64 and add it as a key in GitHub Secrets. Then, pass the value in the following format:
